@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://example.com/#organization",
+  "name": "[Company name]",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "description": "[Same one-sentence description as the homepage and profiles]",
+  "foundingDate": "[YYYY]",
+  "founder": {
+    "@type": "Person",
+    "name": "[Founder name]",
+    "sameAs": ["https://www.linkedin.com/in/[founder-profile]"]
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Street]",
+    "postalCode": "[Postcode]",
+    "addressLocality": "[City]",
+    "addressCountry": "[Two-letter country code]"
+  },
+  "areaServed": ["[Country or region 1]", "[Country or region 2]"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "email": "[email@example.com]",
+    "telephone": "[+00 000 000 000]"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/[company]",
+    "https://github.com/[account]",
+    "https://clutch.co/profile/[company]",
+    "https://www.g2.com/products/[company]/reviews"
+  ]
+}

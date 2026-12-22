@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://example.com/services/[service-slug]/#service",
+  "name": "[Service name]",
+  "serviceType": "[Service category, e.g. Search engine optimization]",
+  "description": "[What the service includes and who it is for, in one or two sentences]",
+  "url": "https://example.com/services/[service-slug]/",
+  "provider": { "@id": "https://example.com/#organization" },
+  "areaServed": ["[Country or region 1]", "[Country or region 2]"],
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "[Who buys it, e.g. B2B software companies]"
+  }
+}

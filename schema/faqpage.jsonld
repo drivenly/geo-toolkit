@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "[Question exactly as written on the page]",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[Answer exactly as written on the page. Lead with the direct answer in the first sentence.]"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "[Second question]",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "[Second answer]"
+      }
+    }
+  ]
+}
