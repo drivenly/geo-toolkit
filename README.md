@@ -1,8 +1,10 @@
 # GEO Toolkit
 
+![GEO Toolkit by Drivenly](assets/geo-toolkit-cover.png)
+
 Free templates and checklists to help a company get found and cited in AI answers (ChatGPT, Gemini, Perplexity, Claude, Google AI Overviews and AI Mode), not only in classic Google results.
 
-Maintained by [Drivenly](https://drivenly.io), an AI marketing and SEO agency.
+Maintained by [Drivenly](https://drivenly.io), an AI marketing and SEO agency. Read the guide to the toolkit: [Free GEO Toolkit](https://drivenly.io/free-geo-toolkit/).
 
 ## What is GEO?
 
